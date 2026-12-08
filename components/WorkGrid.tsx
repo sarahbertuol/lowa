@@ -4,12 +4,14 @@ import { useState } from "react";
 import Reveal from "@/components/Reveal";
 import { cases, categories, type CategoryId } from "@/data/cases";
 
-// Featured first; then the alphabetical order of the tag (Baby shower, Consulting, Event...), then the name.
-const sorted = [...cases].sort(
-  (x, y) =>
-    Number(!!y.featured) - Number(!!x.featured) ||
-    x.tag.localeCompare(y.tag, "en") ||
-    x.name.localeCompare(y.name, "pt"),
+// Featured first, in the order they appear in data/cases.ts; then the alphabetical order of the tag
+// (Baby shower, Consulting, Event...), then the name.
+const sorted = [...cases].sort((x, y) =>
+  x.featured && y.featured
+    ? 0
+    : Number(!!y.featured) - Number(!!x.featured) ||
+      x.tag.localeCompare(y.tag, "en") ||
+      x.name.localeCompare(y.name, "pt"),
 );
 
 const toneClass = { brown: "", sky: " b", butter: " c", sunset: " d" } as const;

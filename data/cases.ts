@@ -32,6 +32,25 @@ export type Case = {
 
 // Card texts need the clients' OK before launch.
 export const cases: Case[] = [
+  // Demos built for US agencies (fictional personas). Featured, and shown first in this order.
+  {
+    name: "Hayes Financial Planning",
+    category: "institutional",
+    tag: "Finance demo",
+    tone: "sky",
+    featured: true,
+    text: "A demo we built for US agencies: a calm, editorial site for a fee-only financial advisor in Austin, with one clear path to a free 15-minute intro.",
+    site: { url: "https://hayes-planning-demo.vercel.app/", host: "hayes-planning-demo.vercel.app", img: "/work/hayes.webp" },
+  },
+  {
+    name: "Elena Ruiz, LMFT",
+    category: "portfolio",
+    tag: "Therapy demo",
+    tone: "butter",
+    featured: true,
+    text: "A demo we built for US agencies: a warm, quiet site for a therapist in California, with anxiety, burnout and life transitions explained in plain words.",
+    site: { url: "https://elenaruiz-therapy-demo.vercel.app/", host: "elenaruiz-therapy-demo.vercel.app", img: "/work/elenaruiz.webp" },
+  },
   {
     name: "Gampi Casa Criativa",
     category: "institutional",

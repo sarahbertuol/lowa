@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
-import WalterScene from "@/components/proposal/WalterScene";
+import ProcessClip from "@/components/ProcessClip";
 import Ticker from "@/components/Ticker";
 import HeroParallax from "@/components/HeroParallax";
 import ProcessProgress from "@/components/ProcessProgress";
@@ -234,7 +234,7 @@ export default function HomePage() {
       <section className="band" id="process" style={{ paddingTop: 0 }}>
         <div className="split">
           <Reveal className="side-frame">
-            <WalterScene />
+            <ProcessClip />
             <div className="card">
               <span className="mono">Live</span>
               <strong>Your site, on the&nbsp;domain.</strong>
