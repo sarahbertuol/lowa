@@ -1,10 +1,12 @@
 /**
- * Walter plays ball in the proposal hero. CSS-only loop (app/proposal/proposal.css, "Walter scene"):
+ * Walter plays ball in the proposal hero. CSS-only loop (walter-scene.css):
  * the ball comes, he heads it away; it stops far off, he runs (eyes closed), picks it up
  * with his mouth, trots back and tosses it again. Poses are swapped by opacity:
  * watch = pack pose 03 (eyes open, tongue out), run = eyes closed, mouth = ball in mouth.
  * With reduced motion he just stands watching the ball at his feet.
  */
+import "./walter-scene.css";
+
 const POSES = ["watch", "run", "mouth"] as const;
 
 export default function WalterScene() {

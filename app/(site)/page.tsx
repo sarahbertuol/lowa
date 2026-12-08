@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
+import WalterScene from "@/components/proposal/WalterScene";
 import Ticker from "@/components/Ticker";
 import HeroParallax from "@/components/HeroParallax";
 import ProcessProgress from "@/components/ProcessProgress";
@@ -233,6 +234,7 @@ export default function HomePage() {
       <section className="band" id="process" style={{ paddingTop: 0 }}>
         <div className="split">
           <Reveal className="side-frame">
+            <WalterScene />
             <div className="card">
               <span className="mono">Live</span>
               <strong>Your site, on the&nbsp;domain.</strong>
@@ -253,7 +255,7 @@ export default function HomePage() {
               <span className="progress" aria-hidden="true" />
               {[
                 ["Step 1", "Brief", "A short form tells us the goal, the audience and the deadline."],
-                ["Step 2", "Structure", "We send the page outline, timeline and fixed price."],
+                ["Step 2", "Proposal", "We send the page outline, timeline and fixed price."],
                 ["Step 3", "Design", "Layout and copy come together, reviewed by a senior designer."],
                 ["Step 4", "Build and check", "Pages built, forms tested, speed and SEO checked."],
                 ["Step 5", "Live", "Site on the domain, with a short handoff for your client."],
